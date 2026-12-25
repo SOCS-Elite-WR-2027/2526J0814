@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ea9c1c3] - 2026-12-25 21:02:58 IST
+
+- **Progression**: `0bc95d4` --> `ea9c1c3`
+- **Old Commit Hash**: `0bc95d4`
+- **New Commit Hash**: `ea9c1c3`
+- **Timestamp (IST)**: `2026-12-25 21:02:58 IST`
+- **Commit Message**: `feat: add Attirra Flutter app`
+
+### Progression Summary
+Added the full Attirra Flutter application under Source-Code/, including lib/main.dart, studio_modules.dart, pubspec.yaml, and widget tests.
+Included Android and web platform configuration, launcher icons, and updated Source-Code/README.md with run and local-preview instructions.
+Documented the upgrade scope and verification notes in ATTIRRA_APP_REVIEW.md and ATTIRRA_PROGRESS.md.
+Merged the 2526J0814 repository initial commit so both README titles are preserved on main.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/ has no .log files for this session (only .gitkeep), so no keystroke timeline was available to compare.
+The staged Source-Code files and commit message were supplied directly in the OpenCode chat session.
+No root keylogger/ logs exist because that duplicate folder was removed in an earlier commit.
+This report reflects the observed session actions and the Git staged diff instead of a keylog capture.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
